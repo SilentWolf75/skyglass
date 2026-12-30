@@ -1,5 +1,7 @@
 # SkyGlass 🛩️
 
+## Not affiliated with Aviar Labs or its SkyGlass 3D flight tracking and aviation intelligence platform (aviarlabs.com).
+
 <p align="center">
   <a href="https://silentwolf75.github.io/skyglass/"><img src="https://img.shields.io/badge/Flash%20in%20browser-FF6D00?logo=googlechrome&logoColor=white" alt="Flash in browser"></a>
   <img src="https://img.shields.io/badge/boards-ESP32--S3%20%C2%B7%20ESP32--P4-E7352C?logo=espressif&logoColor=white" alt="Boards: ESP32-S3 and ESP32-P4">
